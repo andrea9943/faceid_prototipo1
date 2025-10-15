@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acceso al sistema</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Sistema de Ingreso por Reconocimiento Facial</h1>
+    <p class="instructions">Sube una foto para verificar tu identidad. Asegúrate de que tu rostro sea claramente visible.</p>
+    
+    <form method="post" enctype="multipart/form-data">
+      <input type="file" name="photo" id="photo-upload" accept="image/*" required>
+      <label for="photo-upload" class="file-label">Seleccionar una imagen</label>
+      <button type="submit">Verificar</button>
+    </form>
+    {% if result %}
+      <div class="result success">{{ result }}</div>
+    {% endif %}
+
+    {% if error %}
+      <div class="result error">{{ error }}</div>
+    {% endif %}
+  </div>
+</body>
+</html>

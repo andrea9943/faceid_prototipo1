@@ -1,0 +1,115 @@
+/* E general */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/*tarjeta principal*/
+.container {
+    background: #ffffff;
+    padding: 40px 50px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    width: 100%;
+    max-width: 480px;
+    animation: fadeIn 0.8s ease;
+    box-sizing: border-box;
+}
+
+/*Título*/
+h1 {
+    margin-bottom: 15px;
+    font-size: clamp(1.5rem, 4vw, 1.8rem);
+    color: #333;
+}
+
+.instructions {
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 1rem;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+.file-label {
+    display: block;
+    margin: 20px 0;
+    padding: 15px;
+    border: 2px dashed #4facfe;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #f9f9f9;
+    transition: 0.3s;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    color: #4facfe;
+    font-weight: 600;
+}
+
+.file-label:hover {
+    background: #eef7ff;
+    border-color: #007bff;
+}
+
+
+/* E botón verificación */
+button {
+    background: linear-gradient(90deg, #007bff, #00d4ff);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: 0.3s ease-in-out;
+    margin-top: 10px;
+    width: 100%;
+    max-width: 200px;
+}
+
+button:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 5px 12px rgba(0, 123, 255, 0.4);
+}
+
+/* C resultado */
+.result {
+    margin-top: 25px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 15px;
+    border-radius: 12px;
+    animation: fadeIn 0.5s ease;
+}
+
+/* E resultado éxito */
+.result.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+/* E resultado error */
+.result.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Animaciónentrada */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
